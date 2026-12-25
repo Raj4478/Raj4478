@@ -17,7 +17,7 @@ const short = hash => hash.slice(0, 8);
     let art = '';
     for (let i = 0; i < 4; i++) {
       const [x, y] = at(i);
-      if (i) art += line(`M${x - gap + 52} ${y + s / 2}H${x - 52}`, t.soft, 5);
+      if (i) art += line(`M${x - gap + 46} ${y + s / 2}H${x - 46}`, t.soft, 5);
       art += `<g class="b b${i}">${box(t, x, y, s, t[chain[i]])}</g>`;
     }
     return `<clipPath id="c"><rect width="${W}" height="${H}" rx="16"/></clipPath><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="${t.panel}"/><stop offset="1" stop-color="${t.panel2}"/></linearGradient><g clip-path="url(#c)"><rect width="${W}" height="${H}" fill="url(#g)"/><path d="${grid}" stroke="${t.grid}" stroke-width="1.2"/>`

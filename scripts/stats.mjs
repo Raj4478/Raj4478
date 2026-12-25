@@ -1,4 +1,4 @@
-// Redraws assets/activity-light.svg and assets/activity-dark.svg from the GitHub API. Run daily by .github/workflows/stats.yml.
+// Redraws assets/year-light.svg and assets/year-dark.svg from the GitHub API. Run daily by .github/workflows/stats.yml.
 // Usage: GITHUB_TOKEN=... node scripts/stats.mjs [login]
 import fs from 'node:fs';
 import { drawActivity, streaks } from './activity.mjs';
@@ -23,4 +23,4 @@ const weeks = calendar.weeks.map(({ contributionDays: days }) => ({ start: days[
 const days = calendar.weeks.flatMap(week => week.contributionDays).map(day => ({ count: day.contributionCount }));
 console.log(drawActivity({ weeks, total: calendar.totalContributions, merged: data.user.pullRequests.totalCount, ...streaks(days) }));
 
-for (const old of ['stats-light', 'stats-dark']) fs.rmSync(new URL(`../assets/${old}.svg`, import.meta.url), { force: true }); // charts from the previous design
+for (const old of ['activity-light', 'activity-dark']) fs.rmSync(new URL(`../assets/${old}.svg`, import.meta.url), { force: true }); // chart from the previous design

@@ -1,4 +1,5 @@
-<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-still-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Rajeshwar Singh, software engineer, backend and distributed systems. A line runs across the panel, loops once around the word retry, and carries on."></picture>
+<!-- block: about -->
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-still-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Rajeshwar Singh, software engineer, backend and distributed systems. Four linked blocks light up one after another."></picture>
 
 **I build backend systems that keep working when things go wrong:** queues that retry, pipelines that recover, and APIs that stay fast.
 
@@ -8,14 +9,16 @@ SDE-I at a YC-backed insurtech in Chandigarh, India. Open to backend and full-st
 
 <br>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-results-dark.svg"><img src="assets/h-results-light.svg" alt="Results in production"></picture></h3>
+<!-- block: results -->
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-results-dark.svg"><img src="assets/h-results-light.svg" alt="Results"></picture></h3>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg"><img src="assets/results-light.svg" alt="Time to process a claim is down 65%, unhandled queue errors are down 90%, and database response time is down 55%."></picture>
 
-The solid line is what is left. Services run at **99.8% uptime**.
+The filled part of each block is what is left. Services run at **99.8% uptime**.
 
 <br>
 
+<!-- block: experience -->
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-experience-dark.svg"><img src="assets/h-experience-light.svg" alt="Experience"></picture></h3>
 
 **Bimaplan**, SDE-I<br>
@@ -60,9 +63,10 @@ Jun to Nov 2025, remote. LinkedIn Top Startups Canada #4, 2025.
 
 <br>
 
+<!-- block: open-source -->
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-open-source-dark.svg"><img src="assets/h-open-source-light.svg" alt="Merged upstream"></picture></h3>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg"><img src="assets/merged-light.svg" alt="Three branches join one main line: NestJS on 14 September 2026, Mermaid on 15 September 2026, and Vitest on 17 September 2026."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg"><img src="assets/merged-light.svg" alt="Three linked blocks, one for each merge commit: NestJS ddbb4552 on 14 September 2026, Mermaid cf834410 on 15 September 2026, and Vitest 5b95efb6 on 17 September 2026."></picture>
 
 - **NestJS** [#17625](https://github.com/nestjs/nest/pull/17625): stops shutdown listeners from piling up, with regression tests.
 - **Mermaid** [#8236](https://github.com/mermaid-js/mermaid/pull/8236): splits end-to-end runs across two CI shards so snapshots stop timing out.
@@ -72,6 +76,7 @@ Also: accessibility fixes for **Cboard**, a communication app for 10K+ people wi
 
 <br>
 
+<!-- block: projects -->
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg"><img src="assets/h-projects-light.svg" alt="Things I’ve built"></picture></h3>
 
 <a href="https://github.com/Raj4478/mcp-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mcp-guard-dark.svg"><img src="assets/project-mcp-guard-light.svg" width="419" alt="MCP Guard: a popup that lets you allow or block every tool call Claude makes."></picture></a>
@@ -86,6 +91,7 @@ Also: accessibility fixes for **Cboard**, a communication app for 10K+ people wi
 
 <br>
 
+<!-- block: stack -->
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg"><img src="assets/h-stack-light.svg" alt="Stack"></picture></h3>
 
 **Languages:** TypeScript, JavaScript, Python, SQL<br>
@@ -97,10 +103,13 @@ Also: accessibility fixes for **Cboard**, a communication app for 10K+ people wi
 
 <br>
 
+<!-- block: activity -->
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg"><img src="assets/h-activity-light.svg" alt="Activity"></picture></h3>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="GitHub contributions for each week of the last 12 months, with merged pull requests and streaks. Redrawn every day."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="GitHub contributions for each week of the last 12 months, with merged pull requests and streaks. Redrawn every day."></picture>
 
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/end-dark.svg"><img src="assets/end-light.svg" alt="First, solve the problem. Then, write the code."></picture>
+
+This page is a small chain. Each block’s hash is a real SHA-256 of its text and the hash before it, so changing one block changes every block after it. [See how it works](https://github.com/Raj4478/Raj4478/blob/main/scripts/chain.mjs).

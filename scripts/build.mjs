@@ -7,9 +7,12 @@ const W = 846; // width of the README column on a desktop profile page
 {
   const y = 372, cx = 628, r = 82, run = cx + 2 * Math.PI * r + (W - cx);
   const track = `M-20 ${y}H${cx}A${r} ${r} 0 1 0 ${cx} ${y - 2 * r}A${r} ${r} 0 1 0 ${cx} ${y}H${W + 20}`;
-  save('hero', {
-    width: W, height: 446, title: 'Rajeshwar Singh, software engineer, backend and distributed systems',
-    style: `.go{stroke-dasharray:0 ${Math.ceil(run + 200)};stroke-dashoffset:-${Math.round(run - 30)};animation:go 9s cubic-bezier(.45,.05,.4,1) infinite}@keyframes go{0%{stroke-dashoffset:0}75%,100%{stroke-dashoffset:-${Math.ceil(run + 60)}}}@media(prefers-reduced-motion:reduce){.go{animation:none}}`
+  // The dot runs once and stops. Browsers can ignore prefers-reduced-motion inside an <img>, so the README picks hero-still instead.
+  const rest = Math.round(run - 30);
+  const dot = `.go{stroke-dasharray:0 ${Math.ceil(run + 200)};stroke-dashoffset:-${rest}}`;
+  const move = '.go{animation:go 4.5s .4s cubic-bezier(.45,.05,.4,1) backwards}@keyframes go{from{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.go{animation:none}}';
+  for (const [name, style] of [['hero', dot + move], ['hero-still', dot]]) save(name, {
+    width: W, height: 446, title: 'Rajeshwar Singh, software engineer, backend and distributed systems', style
   }, t => `<clipPath id="c"><rect width="${W}" height="446" rx="14"/></clipPath><g clip-path="url(#c)"><rect width="${W}" height="446" fill="${t.ground}"/>`
     + text('Rajeshwar', { x: 34, y: 150, size: 152, weight: 900, fill: t.onGround })
     + text('Singh', { x: 34, y: 290, size: 152, weight: 900, fill: t.onGround })

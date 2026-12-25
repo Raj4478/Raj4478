@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Rajeshwar Singh, software engineer, backend and distributed systems. A line runs across the panel, loops once around the word retry, and carries on."></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-still-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Rajeshwar Singh, software engineer, backend and distributed systems. A line runs across the panel, loops once around the word retry, and carries on."></picture>
 
 **I build backend systems that keep working when things go wrong:** queues that retry, pipelines that recover, and APIs that stay fast.
 
@@ -18,7 +18,7 @@ The solid line is what is left. Services run at **99.8% uptime**.
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-experience-dark.svg"><img src="assets/h-experience-light.svg" alt="Experience"></picture></h3>
 
-**Bimaplan**, Software Development Engineer I<br>
+**Bimaplan**, SDE-I<br>
 Nov 2025 to now, Chandigarh. YC-backed insurtech platform.
 
 - Cut claim processing time by **65%** with an event-driven document pipeline (NestJS, TypeORM, S3, OCR).

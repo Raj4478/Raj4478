@@ -1,110 +1,103 @@
-<div align="center">
-
-<img src="assets/hero.svg" width="100%" alt="Rajeshwar Singh, Software Engineer, backend and distributed systems. An animated event pipeline: API, SQS FIFO, workers, PostgreSQL, and a dead-letter queue with retries." />
-
-<br/>
-
-<a href="https://linkedin.com/in/rajeshwar-singh-b6990419a"><img src="https://img.shields.io/badge/LinkedIn-0b0d1d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iIzYwYTVmYSIvPjxwYXRoIGZpbGw9IiMwYjBkMWQiIGQ9Ik02LjIgOS40aDIuNlYxOEg2LjJ6TTcuNSA1LjRhMS41IDEuNSAwIDEgMSAwIDMgMS41IDEuNSAwIDAgMSAwLTN6TTEwLjQgOS40aDIuNXYxLjJjLjQtLjcgMS4zLTEuNCAyLjctMS40IDIuOCAwIDMuMyAxLjggMy4zIDQuMlYxOGgtMi42di00YzAtMSAwLTIuMi0xLjQtMi4ycy0xLjYgMS4xLTEuNiAyLjFWMThoLTIuNnoiLz48L3N2Zz4=" alt="LinkedIn"/></a>
-<a href="mailto:Singhrajeshwar28@gmail.com"><img src="https://img.shields.io/badge/Email-0b0d1d?style=for-the-badge&logo=gmail&logoColor=f472b6" alt="Email"/></a>
-<a href="https://github.com/Raj4478?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0b0d1d?style=for-the-badge&logo=github&logoColor=ffffff" alt="Repositories"/></a>
-<img src="https://img.shields.io/badge/Chandigarh,_India-0b0d1d?style=for-the-badge&logo=googlemaps&logoColor=5eead4" alt="Chandigarh, India"/>
-
-<br/><br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Rajeshwar Singh, software engineer, backend and distributed systems. A line runs across the panel, loops once around the word retry, and carries on."></picture>
 
 **I build backend systems that keep working when things go wrong:** queues that retry, pipelines that recover, and APIs that stay fast.
 
-<sub>SDE-I at a YC-backed insurtech · Merged into NestJS, Mermaid, and Vitest · Open to backend and full-stack roles</sub>
+SDE-I at a YC-backed insurtech in Chandigarh, India. Open to backend and full-stack roles.
 
-</div>
+[LinkedIn](https://linkedin.com/in/rajeshwar-singh-b6990419a) · [Email](mailto:Singhrajeshwar28@gmail.com) · [All repositories](https://github.com/Raj4478?tab=repositories)
 
-<br/>
+<br>
 
-### ◆ &nbsp;Impact in production
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-results-dark.svg"><img src="assets/h-results-light.svg" alt="Results in production"></picture></h3>
 
-<img src="assets/impact.svg" width="100%" alt="−65% claim processing time, −90% unhandled queue errors, −55% database response time, 99.8% uptime, 10K+ concurrent WebSocket requests, 95+ Lighthouse." />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg"><img src="assets/results-light.svg" alt="Time to process a claim is down 65%, unhandled queue errors are down 90%, and database response time is down 55%."></picture>
 
-<br/>
+The solid line is what is left. Services run at **99.8% uptime**.
 
-### ◆ &nbsp;Experience
+<br>
 
-<img src="assets/experience.svg" width="100%" alt="Timeline: BSc GNDU 2022, MCA CGC Jhanjeri 2025, Full-Stack Engineer at Vosyn Jun–Nov 2025, SDE-I at Bimaplan since Nov 2025." />
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-experience-dark.svg"><img src="assets/h-experience-light.svg" alt="Experience"></picture></h3>
+
+**Bimaplan**, Software Development Engineer I<br>
+Nov 2025 to now, Chandigarh. YC-backed insurtech platform.
+
+- Cut claim processing time by **65%** with an event-driven document pipeline (NestJS, TypeORM, S3, OCR).
+- Cut unhandled errors by **90%** with SQS FIFO queues, a dead-letter queue and retries.
+- Connected **four insurers** (Kotak, Bajaj, ICICI Pru, Tata AIG).
+
+**Vosyn**, Full-Stack Engineer<br>
+Jun to Nov 2025, remote. LinkedIn Top Startups Canada #4, 2025.
+
+- Handled **10K+ concurrent** WebSocket translation requests at 99.5% uptime.
+- Made translation deploys **60% faster** by loading each language from a CDN.
+- Reached a **95+ Lighthouse** score.
 
 <details>
-<summary><b>Read the details</b></summary>
+<summary>More detail, and education</summary>
 
-<br/>
+<br>
 
-**Bimaplan** · Software Development Engineer I · Nov 2025 – present · Chandigarh  
-<sub>YC-backed insurtech platform</sub>
+**Bimaplan**
 
-- Built proxy modules for **four insurers** (Kotak, Bajaj, ICICI Pru, Tata AIG) with **AES-256-CBC** encryption and **JWT** authentication, staging documents in S3.
-- Engineered an event-driven claims document pipeline (NestJS, TypeORM, S3, OCR, batch ingestion) that made claim processing **65% faster**.
-- Designed **AWS SQS FIFO** processing with a dead-letter queue, visibility-timeout tuning, and retry workflows, giving **90% fewer** unhandled errors.
-- Delivered a backdated bulk upload of **33,624 policy rows**, and applied TypeORM indexing that cut database response time by **55%**.
-- Led partner onboarding: REST API contracts and data schemas for claims, policies, and integrations, on infrastructure running at **99.8% uptime**.
+- Built the insurer proxy modules with AES-256-CBC encryption and JWT authentication, staging documents in S3.
+- Tuned queue visibility timeouts and retry workflows.
+- Delivered a backdated bulk upload of 33,624 policy rows.
+- Added TypeORM indexes that cut database response time by 55%.
+- Led partner onboarding: REST API contracts and data schemas for claims, policies and integrations.
 
-**Vosyn** · Full-Stack Engineer · Jun – Nov 2025 · Remote  
-<sub>LinkedIn Top Startups Canada #4, 2025</sub>
+**Vosyn**
 
-- Built an **i18n framework** that lazy-loads each locale from a CDN, making translation deploys **60% faster**.
-- Engineered a custom HTML5 audio player with WebVTT subtitles that shrank the bundle by **180 KB**.
-- Reached a **95+ Lighthouse** score and **98%** mobile usability through code-splitting.
-- Handled **10K+ concurrent** WebSocket translation requests at **99.5%** uptime, and shipped 15+ features across three time zones with GitHub Actions CI/CD.
+- Built a custom HTML5 audio player with WebVTT subtitles that made the bundle 180 KB smaller.
+- Used code-splitting to reach 98% mobile usability.
+- Shipped 15+ features across three time zones with GitHub Actions CI/CD.
+
+**Education**
+
+- MCA, CGC Jhanjeri, 2025
+- BSc, GNDU, 2022
 
 </details>
 
-<br/>
+<br>
 
-### ◆ &nbsp;Open source: merged upstream
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-open-source-dark.svg"><img src="assets/h-open-source-light.svg" alt="Merged upstream"></picture></h3>
 
-<p align="center">
-  <a href="https://github.com/nestjs/nest/pull/17625"><img src="assets/oss-nest.svg" width="32%" alt="nestjs/nest #17625, merged: clean up repeated shutdown signal listeners"/></a>
-  <a href="https://github.com/mermaid-js/mermaid/pull/8236"><img src="assets/oss-mermaid.svg" width="32%" alt="mermaid-js/mermaid #8236, merged: shard scoped e2e runs to avoid snapshot timeouts"/></a>
-  <a href="https://github.com/vitest-dev/vitest/pull/11271"><img src="assets/oss-vitest.svg" width="32%" alt="vitest-dev/vitest #11271, merged: agent reporter respects --silent"/></a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg"><img src="assets/merged-light.svg" alt="Three branches join one main line: NestJS on 14 September 2026, Mermaid on 15 September 2026, and Vitest on 17 September 2026."></picture>
 
-<sub>&nbsp;&nbsp;♿ Also contributed accessibility work to the <b>Cboard AAC platform</b>: WCAG 2.1 AA fixes that raised its accessibility score from 78% to 94% for 10K+ users with speech disabilities.</sub>
+- **NestJS** [#17625](https://github.com/nestjs/nest/pull/17625): stops shutdown listeners from piling up, with regression tests.
+- **Mermaid** [#8236](https://github.com/mermaid-js/mermaid/pull/8236): splits end-to-end runs across two CI shards so snapshots stop timing out.
+- **Vitest** [#11271](https://github.com/vitest-dev/vitest/pull/11271): makes the agent reporter respect `--silent`.
 
-<br/><br/>
+Also: accessibility fixes for **Cboard**, a communication app for 10K+ people with speech disabilities. Its WCAG 2.1 AA score went from 78% to 94%.
 
-### ◆ &nbsp;Things I've built
+<br>
 
-<p align="center">
-  <img src="assets/project-outreach.svg" width="49%" alt="Job Outreach CRM: a Telegram bot that turns a hiring post into a tailored application and finds jobs on its own."/>
-  <img src="assets/project-fieldnotes.svg" width="49%" alt="Fieldnotes Studio: fact-checked Instagram carousels, Reels, and captions from a topic, link, or video."/>
-  <a href="https://github.com/Raj4478/Socially"><img src="assets/project-socially.svg" width="49%" alt="Socially: Next.js social platform, 1.8 s initial load, 200+ beta users."/></a>
-  <a href="https://github.com/Raj4478/Hospital_Management"><img src="assets/project-hospital.svg" width="49%" alt="Hospital Management: React, Node.js, MongoDB, role-based access, API 850 ms to 320 ms."/></a>
-</p>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg"><img src="assets/h-projects-light.svg" alt="Things I’ve built"></picture></h3>
 
-<sub>&nbsp;&nbsp;More: <a href="https://github.com/Raj4478/linkedin-pipeline"><b>linkedin-pipeline</b></a>, an automated pipeline that writes system design, web dev, and career posts for Indian SDEs.</sub>
+<a href="https://github.com/Raj4478/mcp-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mcp-guard-dark.svg"><img src="assets/project-mcp-guard-light.svg" width="419" alt="MCP Guard: a popup that lets you allow or block every tool call Claude makes."></picture></a>
+<a href="https://github.com/Raj4478/Socially"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-socially-dark.svg"><img src="assets/project-socially-light.svg" width="419" alt="Socially: a social app for short posts, follows and #topics, with 200+ beta users."></picture></a>
+<a href="https://github.com/Raj4478/Hospital_Management"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hospital-dark.svg"><img src="assets/project-hospital-light.svg" width="419" alt="Hospital Management: patients, doctors and every meal, tracked from kitchen to bedside."></picture></a>
+<a href="https://github.com/Raj4478/linkedin-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-linkedin-dark.svg"><img src="assets/project-linkedin-light.svg" width="419" alt="LinkedIn Pipeline: writes and posts three times a day for software engineers in India."></picture></a>
+<a href="https://github.com/Raj4478/stickman-reels"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-stickman-dark.svg"><img src="assets/project-stickman-light.svg" width="419" alt="Stickman Reels: Hindi life-lesson Reels, written, voiced and drawn by GitHub Actions."></picture></a>
+<a href="https://github.com/Raj4478/yardagelab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-yardagelab-dark.svg"><img src="assets/project-yardagelab-light.svg" width="419" alt="YardageLab: calculators for quilting, sewing and curtains, with the maths shown."></picture></a>
 
-<br/><br/>
+<br>
 
-### ◆ &nbsp;Stack
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg"><img src="assets/h-stack-light.svg" alt="Stack"></picture></h3>
 
-<img src="assets/stack.svg" width="100%" alt="Stack: TypeScript, JavaScript, Python, SQL; NestJS, Node.js, Express, FastAPI, Django; AWS SQS, S3, Lambda, EC2, Docker, GitHub Actions; PostgreSQL, MongoDB, TypeORM; React, Next.js, Redux Toolkit, Tailwind CSS; Gemini API, Playwright, Jest, Vitest."/>
+**Languages:** TypeScript, JavaScript, Python, SQL<br>
+**Backend:** NestJS, Node.js, Express, FastAPI, Django, REST, WebSockets, JWT<br>
+**Data:** PostgreSQL, MongoDB, TypeORM, migrations, query tuning<br>
+**Cloud:** AWS SQS, S3, Lambda, EC2, Docker, GitHub Actions, Vercel<br>
+**Frontend:** React, Next.js, Redux Toolkit, Tailwind CSS, i18n<br>
+**AI and testing:** Gemini API, structured output, Playwright, Jest, Vitest, node:test
 
-<sub>Specialties: AES-256-CBC + JWT · SQS FIFO + dead-letter queues · OCR document pipelines · TypeORM migrations and query tuning · presigned S3 URLs · cron and batch pipelines · partner API onboarding · i18n over CDN · real-time WebSockets</sub>
+<br>
 
-<br/><br/>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-activity-dark.svg"><img src="assets/h-activity-light.svg" alt="Activity"></picture></h3>
 
-### ◆ &nbsp;Activity
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="GitHub contributions for each week of the last 12 months, with merged pull requests and streaks. Redrawn every day."></picture>
 
-<img src="assets/stats.svg" width="100%" alt="GitHub activity: contributions, merged pull requests, streaks, and a contribution heatmap for the last 12 months."/>
+<br>
 
-<sub>Rendered from the GitHub API by a daily Action in this repo, so it never depends on a third-party stats service.</sub>
-
-<br/><br/>
-
-<div align="center">
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-**First, solve the problem. Then, write the code.**
-
-<a href="mailto:Singhrajeshwar28@gmail.com"><img src="https://img.shields.io/badge/Singhrajeshwar28%40gmail.com-0b0d1d?style=for-the-badge&logo=gmail&logoColor=f472b6" alt="Singhrajeshwar28@gmail.com"/></a>
-<a href="https://linkedin.com/in/rajeshwar-singh-b6990419a"><img src="https://img.shields.io/badge/rajeshwar--singh-0b0d1d?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iIzYwYTVmYSIvPjxwYXRoIGZpbGw9IiMwYjBkMWQiIGQ9Ik02LjIgOS40aDIuNlYxOEg2LjJ6TTcuNSA1LjRhMS41IDEuNSAwIDEgMSAwIDMgMS41IDEuNSAwIDAgMSAwLTN6TTEwLjQgOS40aDIuNXYxLjJjLjQtLjcgMS4zLTEuNCAyLjctMS40IDIuOCAwIDMuMyAxLjggMy4zIDQuMlYxOGgtMi42di00YzAtMSAwLTIuMi0xLjQtMi4ycy0xLjYgMS4xLTEuNiAyLjFWMThoLTIuNnoiLz48L3N2Zz4=" alt="LinkedIn: rajeshwar-singh"/></a>
-
-<sub><img src="https://komarev.com/ghpvc/?username=Raj4478&style=flat-square&label=profile+views&color=4f46e5" alt="Profile views"/></sub>
-
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/end-dark.svg"><img src="assets/end-light.svg" alt="First, solve the problem. Then, write the code."></picture>

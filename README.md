@@ -81,6 +81,9 @@ Also: accessibility fixes for **Cboard**, a communication app for 10K+ people wi
 <a href="https://github.com/Raj4478/stickman-reels"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-stickman-dark.svg"><img src="assets/project-stickman-light.svg" width="419" alt="Stickman Reels: Hindi life-lesson Reels, written, voiced and drawn by GitHub Actions."></picture></a>
 <a href="https://github.com/Raj4478/yardagelab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-yardagelab-dark.svg"><img src="assets/project-yardagelab-light.svg" width="419" alt="YardageLab: calculators for quilting, sewing and curtains, with the maths shown."></picture></a>
 
+- **Socially:** first page loads in 1.8 s, with Core Web Vitals up 35%.
+- **Hospital Management:** API responses went from 850 ms to 320 ms, and patient check-in is 40% faster. Managers and pantry staff each get their own access.
+
 <br>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg"><img src="assets/h-stack-light.svg" alt="Stack"></picture></h3>

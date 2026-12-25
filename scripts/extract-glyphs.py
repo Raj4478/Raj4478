@@ -1,9 +1,9 @@
-"""Writes scripts/glyphs.json: letter outlines and kerning from Unbounded, Red Hat Text and Red Hat Mono (SIL OFL 1.1).
+"""Writes scripts/glyphs.json: letter outlines and kerning from Libre Baskerville (SIL OFL 1.1).
 
 GitHub shows README images without outside fonts, so every word in assets/ is drawn as outlines.
 You only need this again to add characters or fonts:
   pip install fonttools uharfbuzz
-  python scripts/extract-glyphs.py <folder with Unbounded.ttf, RedHatText.ttf and RedHatMono.ttf>
+  python scripts/extract-glyphs.py <folder with Bask.ttf (roman) and BaskI.ttf (italic)>
 """
 import io, json, pathlib, sys
 import uharfbuzz as hb
@@ -13,7 +13,7 @@ from fontTools.varLib.instancer import instantiateVariableFont
 
 CHARS = "".join(map(chr, range(32, 127))) + "−–·’"
 out = {}
-for name, file, weight in (("display", "Unbounded", 700), ("text", "RedHatText", 600), ("mono", "RedHatMono", 500)):
+for name, file, weight in (("roman", "Bask", 400), ("italic", "BaskI", 400)):
     font = instantiateVariableFont(TTFont(pathlib.Path(sys.argv[1]) / f"{file}.ttf"), {"wght": weight})
     data = io.BytesIO(); font.save(data)
     hb_font = hb.Font(hb.Face(data.getvalue()))

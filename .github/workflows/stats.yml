@@ -17,11 +17,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Draw the activity chart
+      - name: Draw the blocks and the activity chart
         env:
           GITHUB_TOKEN: ${{ github.token }}
           STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
-        run: node scripts/stats.mjs ${{ github.repository_owner }}
+        run: |
+          node scripts/build.mjs
+          node scripts/stats.mjs ${{ github.repository_owner }}
       - name: Commit if changed
         run: |
           git add -A assets
